@@ -1,90 +1,157 @@
-# FlexMetal — Sistema de Inspeção de Recebimento de Materiais
+# 📦 Sistema de Inspeção de Recebimento de Materiais
 
-Sistema web profissional para controle e inspeção de recebimento de materiais industriais, com geração automática de laudos, dashboard analítico e controle de acesso por perfil.
+## 📖 Sobre o Projeto
 
----
+Este projeto foi desenvolvido como trabalho acadêmico do curso de Análise e Desenvolvimento de Sistemas da Faculdade de Tecnologia SENAI Gaspar Ricardo Júnior.
 
-## 🚀 Como rodar
+O objetivo é propor a sistematização do processo de inspeção de recebimento de materiais na empresa FlexMetal, substituindo controles manuais realizados em planilhas Excel por um sistema informatizado capaz de aumentar a rastreabilidade, reduzir erros operacionais e melhorar a eficiência do setor de Qualidade.
 
-### Pré-requisitos
-- Node.js v18+
-- npm v9+
+## 🎯 Objetivo
 
-### 1. Backend (API)
+Desenvolver uma solução digital para:
 
-```bash
-cd FlexMetas-API
-npm install
-node src/server.js
+- Padronizar o processo de inspeção de recebimento;
+- Automatizar registros e validações;
+- Melhorar a rastreabilidade dos materiais;
+- Reduzir o tempo de liberação dos materiais;
+- Integrar os setores de Qualidade, Compras e Almoxarifado;
+- Gerar relatórios e indicadores automaticamente.
+
+## 🏭 Contexto do Problema
+
+Atualmente, o processo de inspeção na FlexMetal apresenta desafios como:
+
+- Dependência de planilhas Excel;
+- Registros manuais suscetíveis a erros;
+- Falta de integração entre setores;
+- Dificuldade na rastreabilidade dos materiais;
+- Atrasos na liberação devido à ausência de documentos;
+- Controle descentralizado das informações.
+
+## 💡 Solução Proposta
+
+O projeto propõe a criação de um sistema informatizado para gerenciamento das inspeções de recebimento, permitindo:
+
+- Cadastro de materiais;
+- Controle de fornecedores;
+- Upload de certificados e documentos;
+- Registro digital das inspeções;
+- Emissão automática de laudos;
+- Controle de não conformidades;
+- Dashboard de indicadores;
+- Histórico completo das inspeções.
+
+## 🔄 Fluxo Proposto
+
+```text
+Entrada do Material
+        ↓
+Identificação Automática do Tipo de Inspeção
+        ↓
+Upload de Documentos (NF, OP e Certificados)
+        ↓
+Registro Digital da Inspeção
+        ↓
+Validação Automática
+        ↓
+Liberação ou Bloqueio do Material
+        ↓
+Geração de Relatórios
+        ↓
+Armazenamento e Rastreabilidade
 ```
 
-API disponível em: `http://localhost:3001`
+## 🚀 Funcionalidades
 
-### 2. Frontend
+### Gestão de Materiais
+- Cadastro de materiais
+- Controle de lotes
+- Histórico de recebimentos
 
-```bash
-cd FlexMetas-App
-npm install
-npm run dev
-```
+### Gestão de Fornecedores
+- Cadastro de fornecedores
+- Controle de certificados
+- Histórico de conformidades
 
-App disponível em: `http://localhost:5173`
+### Controle de Inspeção
+- Registro de inspeções
+- Inspeções visuais
+- Inspeções dimensionais
+- Registro de ensaios
+
+### Gestão Documental
+- Upload de certificados
+- Upload de Ordens de Produção
+- Armazenamento digital de documentos
+
+### Relatórios e Indicadores
+- Tempo médio de liberação
+- Índice de não conformidades
+- Histórico de inspeções
+- Relatórios gerenciais
+
+## 📊 Benefícios Esperados
+
+- Redução de até 40% no tempo de liberação dos materiais;
+- Eliminação de retrabalhos;
+- Maior confiabilidade dos registros;
+- Melhor comunicação entre setores;
+- Rastreabilidade completa dos materiais;
+- Apoio à tomada de decisão.
+
+## 🛠️ Tecnologias Sugeridas
+
+### Front-end
+- React
+- HTML5
+- CSS3
+- JavaScript
+
+### Back-end
+- Java
+- Spring Boot
+
+### Banco de Dados
+- PostgreSQL
+
+### Infraestrutura
+- AWS
+- Docker
+
+## 📋 Metodologia
+
+A pesquisa foi desenvolvida utilizando:
+
+- Entrevistas semiestruturadas;
+- Observação direta do processo;
+- Análise documental;
+- Pesquisa qualitativa e descritiva.
+
+## 👥 Autores
+
+### Bianca Isabelle Nunes
+Estudante de Análise e Desenvolvimento de Sistemas - UniSenai Sorocaba
+
+### Caina Antunes
+
+## 🏢 Empresa Estudada
+
+FlexMetal
+
+## 📚 Referências
+
+- Campos (2004)
+- Chiavenato (2020)
+- Feigenbaum (1994)
+- Gil (2019)
+- Juran e Godfrey (1999)
+- Paladini (2019)
+- Slack, Chambers e Johnston (2015)
+
+## 📄 Licença
+
+Este projeto foi desenvolvido para fins acadêmicos e de pesquisa.
 
 ---
 
-## 🔑 Credenciais de acesso
-
-| Perfil | Email | Senha |
-|--------|-------|-------|
-| 👑 Admin | admin@flexmetal.com.br | admin123 |
-| 🔍 Inspetor | ana@flexmetal.com.br | insp123 |
-
----
-
-## 🧪 Testes
-
-```bash
-# Backend (60 testes)
-cd FlexMetas-API
-npm test
-
-# Frontend (80 testes)
-cd FlexMetas-App
-npm test
-```
-
----
-
-## 📁 Estrutura
-
-```
-FlexMetal/
-├── FlexMetas-API/     # Backend Node.js + Express
-├── FlexMetas-App/     # Frontend React + TypeScript
-└── FlexMetas-Docs/    # Documentação e diagramas
-```
-
----
-
-## 🛠 Stack
-
-**Frontend:** React 19, TypeScript, Vite, Recharts, Axios, Sonner, Lucide React
-
-**Backend:** Node.js, Express 5, LowDB, JWT, bcryptjs, PDFKit, Multer
-
----
-
-## 📋 Funcionalidades
-
-- ✅ Autenticação JWT com controle de sessão
-- ✅ Dashboard com gráficos em tempo real
-- ✅ CRUD completo de inspeções
-- ✅ Geração automática de laudos PDF
-- ✅ Upload de documentos por inspeção
-- ✅ Histórico de alterações (audit log)
-- ✅ Notificações automáticas para admin
-- ✅ Exportação CSV
-- ✅ Paginação e filtros avançados
-- ✅ Controle de permissões RBAC (Admin, Inspetor, Visualizador)
-- ✅ Tema claro e escuro
-- ✅ Layout responsivo (mobile e desktop)
+**Projeto desenvolvido como estudo de melhoria e padronização do controle de qualidade na FlexMetal.**
