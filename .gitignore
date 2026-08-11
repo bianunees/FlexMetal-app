@@ -1,0 +1,32 @@
+# ── Node ────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ── Build ────────────────────────────────
+dist/
+build/
+.vite/
+
+# ── Banco de dados ───────────────────────
+FlexMetas-API/data/db.json
+FlexMetas-API/data/*.db
+FlexMetas-API/data/*.db-shm
+FlexMetas-API/data/*.db-wal
+FlexMetas-API/uploads/
+FlexMetas-API/tests/test-db.json
+
+# ── Ambiente ─────────────────────────────
+.env
+.env.local
+.env.production
+
+# ── Editor / OS ──────────────────────────
+.DS_Store
+Thumbs.db
+*.log
+
+# ── Coverage ─────────────────────────────
+coverage/
+.nyc_output/
